@@ -10,4 +10,9 @@
 .tableScroll th, .tableScroll td { padding:14px 16px; text-align:left; vertical-align:top; border-bottom:1px solid #dce4df; }
 .tableScroll th { background:#edf3ef; }
 .tableScroll tr:last-child td { border-bottom:0; }
-@media(max-width:600px) { .content ul, .content ol { font-size:17px; } .tableScroll th, .tableScroll td { padding:12px; } }
+@media(max-width:600px) {
+  .content ul, .content ol { font-size:17px; }
+  .tableScroll { overflow-x: visible; }
+  .tableScroll table { min-width:0; table-layout:fixed; font-size:14px; }
+  .tableScroll th, .tableScroll td { padding:8px; overflow-wrap:anywhere; }
+}

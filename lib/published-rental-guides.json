@@ -4017,5 +4017,119 @@
     "status": "published",
     "publishedAt": "2026-11-28T08:04:16.344+01:00",
     "updatedAt": "2026-11-28T08:04:16.344+01:00"
+  },
+  {
+    "id": "G037",
+    "slug": "cistac-snega-ili-lopata",
+    "title": "Lopata ili čistač snega: kada razmotriti mašinu za prilaz",
+    "description": "Kada ručno uklanjanje snega ima više smisla, a kada razmotriti čistač: uporedi oblik prilaza, prolaz, podlogu i mesto izbacivanja.",
+    "intro": "Lopata je često jednostavniji izbor za stepenice, uske prolaze i male površine sa mnogo uglova. Motorni čistač snega vredi razmotriti kada je površina povezana i otvorena, mašina može da priđe i postoji prostor gde se sneg može bezbedno izbaciti. Pre odluke proveri podlogu, nagib, najuži prolaz i ograničenja konkretnog modela; sama kvadratura nije dovoljna.",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Brz izbor prema prostoru"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Situacija",
+          "Orijentacija"
+        ],
+        "rows": [
+          [
+            "Stepenice ili uske krivine",
+            "Lopata ili drugi ručni alat; proveri da sneg neće blokirati prolaz."
+          ],
+          [
+            "Duga, povezana staza",
+            "Razmotri čistač ako mašina može da priđe i okrene se, uz bezbedno mesto za izbacivanje."
+          ],
+          [
+            "Šljunak ili nagib",
+            "Proveri uputstvo konkretnog modela i nemoj pretpostaviti da odgovara."
+          ],
+          [
+            "Sneg uz vozila ili pešake",
+            "Prvo odredi bezbednu zonu za izbacivanje."
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Ovo je kvalitativna orijentacija, a ne granica površine ili količine snega za izbor mašine. Stanje snega i ograničenja se razlikuju po modelu. Ako se sneg može čistiti samo na više malih, međusobno odvojenih mesta, ručni alat može bolje da odgovara rasporedu. Ako postoji duža neprekinuta trasa, mašinu možeš razmotriti tek kada pristup i mesto za izbacivanje odgovaraju njenim merama i uputstvu."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Proveri prolaz i podlogu za konkretan model"
+      },
+      {
+        "type": "paragraph",
+        "text": "Uputstvo za Honda HSS655ET navodi širinu okvira od 550 mm i širinu zahvata snega od 500 mm. To su dve različite mere: uporedi širinu okvira sa najužim vratima ili prolazom, a radnu širinu zahvata koristi samo kao podatak o tom modelu. Za drugu mašinu proveri njeno posebno uputstvo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Isto uputstvo za porodicu Honda HSS655ET/HSS655ETD izričito zabranjuje upotrebu na šljunkovitoj podlozi, na krovu i u zatvorenom prostoru. Navodi i najveći dozvoljeni nagib od 10°. To nisu opšta pravila za sve čistače snega, niti ovaj vodič procenjuje nagib tvog prilaza. Ako je teren nagnut ili podloga nije ravna i čvrsta, opiši uslove i proveri odgovarajući model pre rezervacije. [Uputstvo proizvođača za Honda HSS655ET](https://www.honda-powerequipment.si/wp-integrations/import/files/sl/HSS655K1ET.pdf)"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Kada ručno čišćenje ostaje razumniji izbor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lopata je lakša za uske delove koje mašina ne može da dohvati, stepenice i površine podeljene preprekama. Može biti pogodnija i kada na lokaciji ne postoji bezbedno mesto za izbacivanje snega ili kada uputstvo konkretnog čistača ne dozvoljava tvoju podlogu. Nemoj pretpostaviti da će ista mašina odgovarati asfaltu, behatonu, zemlji i šljunku."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nemoj zaključivati da je motorni čistač odgovarajući samo zato što je prilaz velik. Prolaz, okretanje, prevoz, nagib i mesto na koje sneg odlazi mogu da isključe konkretan model. Uputstvo proizvođača je merodavno za taj model; Honda Srbija u svom programu navodi HSS 655ET i HSS 655ETD, ali sama sličnost naziva nije potvrda da su varijante iste. [Honda Power Equipment Srbija – čistači snega](https://www.honda-powerequipment.rs/prodajni-program/ciscenje-snega/freze-za-sneg/)"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Šta navesti pre upita za najam"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pošalji kratak opis koji omogućava da se proveri pristup i prikladnost opreme:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "približnu dužinu i širinu staze ili prilaza, kao i da li je površina povezana ili podeljena;",
+          "vrstu podloge i da li postoje nagib, stepenice, ivičnjaci, automobili ili uski prolazi;",
+          "najmanju širinu vrata ili prolaza na putu do površine;",
+          "gde bi sneg mogao da se izbaci, bez ugrožavanja ljudi, vozila ili prolaza;",
+          "kakav je sneg na lokaciji i kada ti je alat potreban;",
+          "adresu i uslove prilaza za prevoz, kao i željeni termin."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Na javnoj stranici Alat Rent kataloga prikazan je [Honda HSS 655ET čistač/bacač snega](https://alatrent.rs/sr/alat/honda-hss-655et-cistac-bacac-snega-cr-22419). Stranica ne potvrđuje da je model slobodan za izabrani datum. Pre rezervacije traži potvrdu dostupnosti, tačne varijante i kompleta, pa uskladi teren sa uputstvom koje dobijaš uz konkretan alat."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Izvori"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "[Honda HSS655ET(T)/HSS655ETD(TS) – uputstvo za upotrebu](https://www.honda-powerequipment.si/wp-integrations/import/files/sl/HSS655K1ET.pdf)",
+          "[Honda Power Equipment Srbija – program čistača snega](https://www.honda-powerequipment.rs/prodajni-program/ciscenje-snega/freze-za-sneg/)",
+          "[Alat Rent – Honda HSS 655ET](https://alatrent.rs/sr/alat/honda-hss-655et-cistac-bacac-snega-cr-22419)"
+        ]
+      }
+    ],
+    "toolIds": [
+      "crafter-22419"
+    ],
+    "status": "published",
+    "publishedAt": "2026-11-29T08:20:38+01:00",
+    "updatedAt": "2026-11-29T08:20:38+01:00"
   }
 ]

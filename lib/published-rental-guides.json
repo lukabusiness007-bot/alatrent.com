@@ -4131,5 +4131,147 @@
     "status": "published",
     "publishedAt": "2026-11-29T08:20:38+01:00",
     "updatedAt": "2026-11-29T08:20:38+01:00"
+  },
+  {
+    "id": "G032",
+    "slug": "airless-ili-hvlp-masina-za-krechenje",
+    "title": "Airless ili HVLP mašina za krečenje: šta proveriti pre izbora",
+    "description": "Airless i HVLP nisu isto. Uporedi zadatak, premaz i ograničenja konkretnog modela; proveri i kako proizvođač klasifikuje Bosch PFS 5000 E.",
+    "intro": "Airless i HVLP su različiti načini raspršivanja premaza, pa izbor treba vezati za konkretan posao, materijal i model. Airless pumpom potiskuje materijal bez vazduha za atomizaciju, dok HVLP koristi veliki protok vazduha pri nižem pritisku, prema [WAGNER vodiču za Airless tehnologiju](https://www.wagner-group.com/en/guide/what-is-airless-airless-technology-guide/airless-sprayers-for-do-it-yourselfers/). Ipak, oznaka na uređaju sama ne potvrđuje da je određeni premaz kompatibilan.",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Airless i HVLP nisu isti sistem"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kod Airless sistema pumpa potiskuje materijal kroz uređaj, bez vazduha za atomizaciju. HVLP je skraćenica od „High Volume Low Pressure“: za raspršivanje koristi veliki protok vazduha pri nižem pritisku. To su opisi principa rada, a ne garancija istog rezultata kod svih uređaja."
+      },
+      {
+        "type": "paragraph",
+        "text": "Naziv „pištolj za farbanje“ ili „mašina za krečenje“ nije dovoljan da utvrdi tehnologiju. Proveri kako proizvođač naziva tačan model i šta njegovo uputstvo kaže o nameni i kompatibilnim premazima."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Kada razmotriti koji pristup"
+      },
+      {
+        "type": "paragraph",
+        "text": "Proizvođačke preporuke su smernice za proveru, ne univerzalno pravilo: odluku menjaju veličina i oblik površine, željeni završni izgled, premaz i konkretan uređaj."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Posao ili pitanje",
+          "Šta može da usmeri izbor",
+          "Šta obavezno proveriti"
+        ],
+        "rows": [
+          [
+            "Srednji ili veći projekat koji razmatra WAGNER Control Pro 250 M",
+            "WAGNER za ovaj model navodi srednje i velike projekte.",
+            "Da li tačan premaz i namena odgovaraju uputstvu modela i tehničkom listu premaza."
+          ],
+          [
+            "Vrata, garažna vrata ili ograda",
+            "WAGNER navodi da HVLP često može biti pogodniji za ove poslove zbog kontrolisanijeg nanošenja.",
+            "Površinu, premaz, završni izgled i preporuku za konkretan uređaj; „često“ ne znači „uvek“."
+          ],
+          [
+            "Nameštaj ili manja/srednja površina sa zahtevom za finijom završnom obradom",
+            "WAGNER kao čestu primenu HVLP navodi finu obradu nameštaja i manjih ili srednjih površina.",
+            "Da li je uređaj predviđen za materijal i rezultat koji želiš."
+          ],
+          [
+            "Nisi siguran koja je boja ili premaz",
+            "Ne biraj samo prema oznaci Airless ili HVLP.",
+            "Uputstvo konkretnog uređaja i tehnički list proizvođača premaza."
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Smernice za vrata i ograde potiču iz [WAGNER FAQ-a za Airless](https://www.wagner-group.com/uk/do-it-yourself/service-and-consulting/faqs-for-diyers/faqs-for-airless-sprayer/), a primer nameštaja i finije obrade iz [WAGNER FAQ-a za HVLP](https://www.wagner-group.com/en/do-it-yourself/service-and-consulting/faqs-for-diyers/faqs-for-hvlp-sprayer/). One ne zamenjuju proveru uputstva i premaza."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Proveri oznaku konkretnog modela"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dve stranice alata mogu izgledati kao da nude „Airless ili HVLP“ izbor, ali naziv treba proveriti u dokumentaciji proizvođača:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "[WAGNER Control Pro 250 M](https://alatrent.rs/sr/alat/wagner-control-pro-250-m-masina-za-krecenje-cr-31662) proizvođač opisuje kao Airless uređaj. WAGNER ga navodi za srednje i velike projekte; to nije potvrda dostupnosti, cene ili konkretnog kompleta za traženi termin.",
+          "[Bosch PFS 5000 E](https://alatrent.rs/sr/alat/bosch-pfs5000e-masina-za-krecenje-1200w-cr-584) Boschov priručnik naziva „fine-spray system“. U otvorenom priručniku nisam našao da Bosch ovaj tačan model izričito klasifikuje kao HVLP, zato ga ovde ne predstavljam kao HVLP."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "„Fine-spray“ i „HVLP“ ne treba poistovećivati bez jasne potvrde proizvođača za određeni uređaj. Boschov [priručnik za PFS 5000 E](https://www.bosch-diy.com/storage/en-za/pfs-5000-e-100035501-original-pdf-325261-en-za.pdf) daje modelsku namenu i oznaku; konkretne tvrdnje o ovom modelu ovde se oslanjaju na taj priručnik."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Šta proveriti pre upita za najam"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pre izbora modela prikupi informacije koje određuju kompatibilnost i obim posla:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Koji premaz ćeš nanositi? Zapiši naziv proizvoda i proveri njegov tehnički list.",
+          "Koju površinu obrađuješ: zid, vrata, ogradu ili nameštaj? Navedi približnu veličinu i oblik.",
+          "Kakav završni izgled očekuješ i koliko su važni ivice, uglovi i detalji?",
+          "Koji tačan model i koji delovi kompleta su dostupni za izabrani termin? Potvrdi to pre dogovora; javna stranica alata ne garantuje raspoloživost.",
+          "Da li uslovi prostora i premaza zahtevaju posebne mere? Prati uputstvo uređaja i bezbednosne informacije premaza."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Ako još nemaš konkretan model, možeš prvo uporediti [WAGNER Control Pro 250 M](https://alatrent.rs/sr/alat/wagner-control-pro-250-m-masina-za-krecenje-cr-31662) i [Bosch PFS 5000 E](https://alatrent.rs/sr/alat/bosch-pfs5000e-masina-za-krecenje-1200w-cr-584), pa u upitu navesti posao, površinu, premaz i termin. Cena i dostupnost potvrđuju se za konkretan zahtev; pogledaj i vodič o [ceni najma alata i dostavi](https://alatrent.rs/sr/saveti/cena-najma-alata-i-dostave)."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Bezbednost i granice vodiča"
+      },
+      {
+        "type": "paragraph",
+        "text": "Raspršivanje može stvarati štetnu maglu i isparenja; WAGNER upozorava da magla nastala raspršivanjem i isparenja rastvarača mogu biti štetni i upućuje na zaštitu disajnih organa i provetravanje. Pre rada proveri uputstvo tačnog uređaja i bezbednosne podatke premaza. Ovaj vodič služi za izbor i pripremu upita, ne za podešavanje, razređivanje ili rukovanje sistemom."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Izvori"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "[WAGNER: What is Airless?](https://www.wagner-group.com/en/guide/what-is-airless-airless-technology-guide/airless-sprayers-for-do-it-yourselfers/)",
+          "[WAGNER: FAQ for Airless sprayer](https://www.wagner-group.com/uk/do-it-yourself/service-and-consulting/faqs-for-diyers/faqs-for-airless-sprayer/)",
+          "[WAGNER: FAQ for HVLP sprayer](https://www.wagner-group.com/en/do-it-yourself/service-and-consulting/faqs-for-diyers/faqs-for-hvlp-sprayer/)",
+          "[WAGNER: Control Pro 250 M](https://www.wagner-group.com/de/heimwerker/produkte-zubehoer/produkt/airless-sprayer-control-pro-250-m/)",
+          "[Bosch DIY: PFS 5000 E uputstvo za upotrebu](https://www.bosch-diy.com/storage/en-za/pfs-5000-e-100035501-original-pdf-325261-en-za.pdf)"
+        ]
+      }
+    ],
+    "toolIds": [
+      "crafter-31662",
+      "crafter-584"
+    ],
+    "status": "published",
+    "publishedAt": "2026-11-30T15:21:00+01:00",
+    "updatedAt": "2026-11-30T15:21:00+01:00"
   }
 ]

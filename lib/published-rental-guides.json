@@ -4273,5 +4273,133 @@
     "status": "published",
     "publishedAt": "2026-11-30T15:21:00+01:00",
     "updatedAt": "2026-11-30T15:21:00+01:00"
+  },
+  {
+    "id": "G021",
+    "slug": "kada-parket-moze-da-se-hobluje",
+    "title": "Može li svaki parket da se hobluje? Šta proveriti pre najma",
+    "description": "Ne može svaki drveni pod da se hobluje. Saznaj zašto treba utvrditi tačan tip poda i proveriti uputstvo proizvođača pre izbora hoblerice.",
+    "intro": "Ne može svaki pod koji se zove parket da se hobluje. Odluka zavisi od tačnog proizvoda, njegove konstrukcije, uputstva proizvođača i stanja poda. Pre nego što rezervišeš hoblericu, pronađi oznaku poda i proveri dokumentaciju za baš taj proizvod. Ako ne možeš pouzdano da ga identifikuješ ili ne znaš šta je ranije rađeno, zatraži procenu proizvođača ili podopolagača.",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Zašto naziv „parket” nije dovoljan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Podovi koji izgledaju slično mogu imati različitu konstrukciju i različita ograničenja za obnovu. Zato se preporuka za jedan model ne prenosi na drugi samo zato što oba prodavac ili vlasnik zove parketom."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kährs za svoje višeslojne drvene podove opisuje 3-slojnu, 2-slojnu i furnirsku konstrukciju. U svojoj dokumentaciji navodi da se pojedini njegovi 2-slojni i 3-slojni proizvodi mogu ponovo brusiti, dok za Kährs furnirske podove kaže da se ne bruse kao inženjerski podovi. To su ograničenja za identifikovane Kährs proizvode, a ne univerzalna tabela za sve marke."
+      },
+      {
+        "type": "paragraph",
+        "text": "Drugi primer je Junckers uputstvo za njegove masivne single-stave blokove: dokument za tu konkretnu podnu konstrukciju uključuje brušenje u fazi završne obrade. Ono ne potvrđuje šta treba raditi sa nepoznatim ili drugačije napravljenim podom. Proizvođač, kolekcija i važeće uputstvo su bitni."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Šta proveriti pre izbora mašine"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Šta znaš o podu",
+          "Sledeći korak",
+          "Šta ne zaključivati"
+        ],
+        "rows": [
+          [
+            "Poznata marka i kolekcija, sačuvano uputstvo",
+            "Proveri odeljak proizvođača o obnovi i dozvoljenoj obradi; nejasnoću potvrdi kod proizvođača ili podopolagača",
+            "Da uputstvo za drugi proizvod iste marke automatski važi"
+          ],
+          [
+            "Proizvođač izričito kaže da se taj proizvod ne brusi",
+            "Nemoj birati hoblericu za brušenje tog proizvoda; pitaj za odobrenu alternativu održavanja",
+            "Da naziv „parket” poništava ograničenje za konkretan proizvod"
+          ],
+          [
+            "Ne znaš marku, konstrukciju ili istoriju prethodnih radova",
+            "Odloži najam dok proizvod ne identifikuješ ili stručnjak ne proceni pod",
+            "Da se podobnost može potvrditi samo izgledom ili fotografijom"
+          ],
+          [
+            "Uputstvo razlikuje obnovu površinskog premaza od brušenja drveta",
+            "Razjasni koji rezultat želiš i koji postupak proizvođač dozvoljava",
+            "Da je ponovno lakiranje isto što i hoblovanje do drveta"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Praktično, potraži račun, etiketu sa pakovanja, naziv kolekcije ili dokument koji je ostao posle postavljanja poda. Zatim proveri baš tu oznaku u uputstvu proizvođača. Ako dokument pominje posebnu konstrukciju, furnir, fabričku završnu obradu ili ograničenje za brušenje, nemoj zameniti to opštim savetom sa interneta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pitaj i da li je pod ranije brušen, popravljan ili mu je menjana završna obrada. Ako je istorija nepoznata, nemoj pretpostavljati koliko materijala je ostalo. Ovaj vodič ne određuje stanje konkretnog poda i ne daje dozvoljenu debljinu skidanja, broj obnova, granulaciju ili podešavanje mašine."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Kada prvo tražiti stručnu procenu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zaustavi planiranje hoblovanja ako ne možeš da utvrdiš koji je proizvod postavljen, ako uputstvo za njega nije dostupno ili ako proizvođač navodi ograničenje. Isto važi kada prethodni radovi nisu poznati, a odluka zavisi od preostalog gornjeg sloja. Fotografija može pomoći da opišeš prostor i vidljivo stanje, ali ne zamenjuje oznaku proizvoda ili proveru stručnjaka."
+      },
+      {
+        "type": "paragraph",
+        "text": "Razlikuj i cilj rada: proizvođač nekog gotovog poda može opisati obnavljanje završnog sloja, što nije nužno isto što i dubinsko brušenje. Tarkett, na primer, savetuje o svojim gotovim proizvodima i razlikuje ponovnu završnu obradu od brušenja do osnovnog sloja drveta. Njegov savet ne treba prenositi na drugi brend ili kolekciju."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Šta poslati pre upita za najam"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ako je podobnost poda potvrđena, pošalji:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "fotografiju etikete, računa ili dokumentacije sa markom i kolekcijom poda;",
+          "relevantnu stranu uputstva proizvođača o obnovi;",
+          "poznatu istoriju ranijeg brušenja i popravki;",
+          "opis željenog rezultata i okvirnu površinu;",
+          "željeni termin i podatke koji pomažu da se potvrde pristup i transport."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Na javnoj stranici [hoblerice za parket](/sr/alat/hoblerica-za-parket) Alat Rent traži opis posla i termin kako bi potvrdio odgovarajući model, pribor i uslove najma. Ta stranica ne potvrđuje raspoloživost konkretnog modela za svaki datum. Kada je tip poda razjašnjen, pogledaj i [kako se bira komplet za obradu parketa](/sr/saveti/hoblerica-ivicna-brusilica-polirka); taj vodič se bavi ulogama mašina i priborom, ne procenom podobnosti poda."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Izvori"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "[Kährs: konstrukcija višeslojnih drvenih podova](https://www.kahrs.com/global/facts/wood-construction) — informacije o konstrukcijama proizvoda Kährs.",
+          "[Kährs: furnirski drveni podovi](https://www.kahrs.com/us/floors/veneer-wood-flooring) — uputstvo i ograničenja za Kährs furnirske podove.",
+          "[Junckers: uputstvo za single-stave blokove](https://www.junckers.com/wood-flooring/guidance/technical-advice/product-data-sheets/c-floor-systems-commercial-residential/single-stave-blocks-laying-instructions-c-9-0) — završna obrada za konkretan Junckers sistem masivnih blokova.",
+          "[Tarkett Srbija: hoblovanje parketa](https://www.tarkett.rs/sr_RS/node/hoblovanje-parketa-9986) — saveti za Tarkett gotove proizvode; nisu prenosivi na druge kolekcije.",
+          "[Alat Rent: hoblerica za parket](https://alatrent.rs/sr/alat/hoblerica-za-parket) — javne informacije o slanju opisa posla i termina radi potvrde modela, pribora i uslova."
+        ]
+      }
+    ],
+    "toolIds": [
+      "tool-037"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-03T13:09:26Z",
+    "updatedAt": "2026-12-03T13:09:26Z"
   }
 ]

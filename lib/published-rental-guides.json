@@ -4401,5 +4401,117 @@
     "status": "published",
     "publishedAt": "2026-12-03T13:09:26Z",
     "updatedAt": "2026-12-03T13:09:26Z"
+  },
+  {
+    "id": "G019",
+    "slug": "termalna-kamera-curenje-vode-ogranicenja",
+    "title": "Može li termalna kamera da pronađe curenje vode? Mogućnosti i ograničenja",
+    "description": "Termalna kamera može da pokaže temperaturnu anomaliju, ali ne potvrđuje sama curenje. Saznaj šta proveriti pre najma i kada tražiti stručnu dijagnostiku.",
+    "intro": "Termalna kamera može da ukaže na površinu sa neuobičajenim temperaturnim obrascem koji vredi dodatno proveriti. Sama slika, međutim, ne potvrđuje da postoji curenje vode, gde je kvar ili šta ga je izazvalo: kamera prikazuje temperaturu vidljive površine, a ne vodu unutar zida. Ako ti je cilj pouzdana dijagnoza instalacije, planiraj dodatno merenje ili stručnu procenu, a ne samo najam kamere.",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Šta termalna kamera zapravo prikazuje"
+      },
+      {
+        "type": "paragraph",
+        "text": "Uređaj registruje infracrveno zračenje sa površine i pretvara razlike u termalnu sliku. Kada vlaga utiče na to kako se deo zida, poda ili plafona zagreva i hladi, može se pojaviti obrazac koji je vredno proveriti. U odgovarajućim uslovima pregled široke površine može pomoći da se odabere zona za sledeći korak."
+      },
+      {
+        "type": "paragraph",
+        "text": "To nije snimak unutrašnjosti zida niti direktno merenje količine vode. FLIR opisuje kameru kao pomoć u uočavanju mogućih obrazaca, uz preporuku da se sumnja proveri meračem vlage. Tumačenje zavisi i od konstrukcije objekta i konkretne kamere."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pitanje",
+          "Šta termalna slika može da pokaže",
+          "Šta ne potvrđuje sama"
+        ],
+        "rows": [
+          [
+            "Gde postoji temperaturna razlika?",
+            "Obrazac na vidljivoj površini koji vredi dodatno proveriti",
+            "Da je uzrok voda ili curenje"
+          ],
+          [
+            "Da li je materijal vlažan?",
+            "Može pomoći da se izabere zona za sledeće merenje",
+            "Količinu vlage niti uzrok njenog nastanka"
+          ],
+          [
+            "Odakle voda dolazi?",
+            "Jedan mogući trag u pregledu objekta",
+            "Izvor, tačku kvara ili mesto popravke"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Zašto temperaturna razlika nije dokaz curenja"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sličan hladniji ili topliji obrazac može nastati i bez curenja. Kondenzacija, promena vlažnosti vazduha, različita izolacija, materijal zida, grejanje ili promenljivi uslovi mogu menjati temperaturu površine. Infrared Training Center, na primer, opisuje kako nedovoljna izolacija može dati hladan obrazac koji se zameni za prodor vode."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zato termogram ne odgovara sam na pitanja: da li curi cev, odakle voda dolazi, koliki je obim problema ili šta treba popravljati. Kamera ne vidi kroz zid, a boja na ekranu nije dijagnoza uzroka. FLIR i stručni materijali za termografiju naglašavaju da su za proveru potrebne i druge metode."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Pregled, potvrda i dijagnoza su različiti koraci"
+      },
+      {
+        "type": "paragraph",
+        "text": "Za sumnjivu zonu, dodatna provera vlagom može pomoći da se proceni da li je materijal zaista vlažan. Ako treba utvrditi izvor ili odrediti popravku, stručnjak može proceniti koje su još metode potrebne. Sam vlagomer takođe nije automatski dokaz gde je cev oštećena; on daje drugi podatak koji treba tumačiti u kontekstu materijala i objekta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ako se tragovi vlage ponavljaju, šire se ili su povezani sa instalacijom koju ne možeš da pregledaš, nemoj samostalno zaključivati iz jednog termograma niti odlagati stručnu procenu. Ovaj vodič ne opisuje postupak snimanja, rad na cevima ili način popravke."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Kada ima smisla raspitati se o najmu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pre upita razjasni šta ti treba: preliminarni prikaz temperaturnih razlika ili potvrda uzroka curenja. Za prvi cilj možeš pitati da li je konkretna kamera primerena planiranom pregledu. Za drugi cilj raspitaj se kod stručne službe za dijagnostiku; najam uređaja sam po sebi ne obezbeđuje tumačenje nalaza."
+      },
+      {
+        "type": "paragraph",
+        "text": "Na stranici [termalne kamere za najam](/sr/alat/termalna-kamera) Alat Rent traži opis posla i termin radi potvrde konkretnog modela, dodataka i uslova. Stranica ne potvrđuje da svaki model može da utvrdi curenje niti da je dostupan za svaki datum. Zapiši gde se pojavljuje trag, kada si ga primetio i kakvu odluku želiš da doneseš. Fotografija može pomoći da opišeš problem, ali ne potvrđuje njegov uzrok."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ako tek biraš između uređaja prema vrsti podatka koji želiš da dobiješ, pogledaj vodič [termalna kamera ili IC termometar](/sr/saveti/termalna-kamera-ili-ic-termometar). On poredi merne izlaze; ovaj tekst se bavi granicama zaključaka kod sumnje na curenje."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Izvori"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "[FLIR: How To Detect a Water Leak with Thermal Imaging](https://www.flir.com/discover/professional-tools/how-to-detect-a-water-leak-with-thermal-imaging) — opis temperaturnih obrazaca i potrebe za dodatnom proverom.",
+          "[FLIR: Flood and Leak Remediation](https://www.flir.com/en-gb/news-center/professional-tools/flood-and-leak-remediation-make-sure-youre-ready/) — kamera kao pomoć u pregledu; merač vlage kao dodatni korak.",
+          "[Infrared Training Center: Thermography for Building Science Applications](https://www.infraredtraining.com/en-gb/home/resources/blog/thermography-for-building-science-applications/) — primeri zbog kojih se temperaturna šara može pogrešno protumačiti.",
+          "[Infrared Training Center: Mechanical Applications for Industrial Infrared](https://www.infraredtraining.com/en-US/home/free-learning/blog/mechanical-applications-for-industrial-infrared/) — granice termalnih slika i potreba za drugom analizom; industrijski kontekst.",
+          "[Alat Rent: termalna kamera za najam](https://alatrent.rs/sr/alat/termalna-kamera) — javna stranica traži opis posla i termin radi potvrde modela, dodataka i uslova. Ne potvrđuje raspoloživost ni dijagnostičku namenu."
+        ]
+      }
+    ],
+    "toolIds": [
+      "tool-058"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-04T15:20:00Z",
+    "updatedAt": "2026-12-04T15:20:00Z"
   }
 ]

@@ -4513,5 +4513,135 @@
     "status": "published",
     "publishedAt": "2026-12-04T15:13:59Z",
     "updatedAt": "2026-12-04T15:13:59Z"
+  },
+  {
+    "id": "G016",
+    "slug": "trajanje-isusivanja-zidova-i-kosuljice",
+    "title": "Koliko se suši košuljica pre poda? Merenje je važnije od kalendara",
+    "description": "Saznaj zašto broj dana nije potvrda da je košuljica spremna, šta utiče na plan i koje podatke tražiti pre najma opreme za sušenje.",
+    "intro": "Ne postoji jedan broj dana koji potvrđuje da je svaka košuljica spremna za parket, laminat ili drugu podnu oblogu. Rok zavisi od sastava i debljine podloge, uslova u objektu i završnog sistema. Pre postavljanja poda traži proveru rezidualne vlage prema uputstvu za konkretnu košuljicu, oblogu i lepak; hodanje po površini ili protek vremena sami ne dokazuju spremnost.",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Prohodna površina nije isto što i spremna podloga"
+      },
+      {
+        "type": "paragraph",
+        "text": "Košuljica može da deluje čvrsto na površini, a da još ne ispunjava uslove za završnu oblogu. Sušenje i očvršćavanje nisu ista provera. MAPEI u tehničkom priručniku navodi da se rezidualna vlaga proverava instrumentom i usklađuje sa vrstom završnog poda. Bona, za konkretan sistem lepljenja, traži merenje sadržaja vlage i usklađenost sa važećim zahtevima. To su razlozi da se odluka ne zasniva samo na datumu izlivanja ili osećaju pod rukom."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Zašto se uslovi razlikuju"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cementna i kalcijum-sulfatna košuljica nisu ista podloga. Ni parket, laminat, vinil i keramika nemaju nužno isti zahtev za vlagu. Na odluku mogu uticati i konkretan lepak ili podloga, podno grejanje i tehnički list proizvođača. Zato nemoj preuzimati procenat iz članka ili uputstva za drugi proizvod kao univerzalni prag."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Podatak",
+          "Šta prikupiti",
+          "Šta ne zaključivati"
+        ],
+        "rows": [
+          [
+            "Vrsta podloge",
+            "Naziv i sastav košuljice, ako su poznati",
+            "Da su sve košuljice jednake zato što izgledaju slično"
+          ],
+          [
+            "Slojevi poda",
+            "Oznaku završne obloge i predviđeni lepak ili sistem",
+            "Da jedna granica vlage važi za svaki pod"
+          ],
+          [
+            "Radovi i uslovi",
+            "Datum ugradnje, približnu debljinu, podno grejanje i podatak o dodatnim mokrim radovima",
+            "Da je pod spreman zato što je prošao opšti kalendarski rok"
+          ],
+          [
+            "Provera",
+            "Izmereni rezultat, primenjenu metodu, datum i ko je proveru uradio",
+            "Da očitavanje sobne relativne vlažnosti predstavlja vlagu unutar košuljice"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Šta tražiti u proveri vlage"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zamoli izvođača poda ili odgovornu stručnu osobu da potvrdi koja metoda odgovara tvojoj podlozi i planiranoj oblozi, koliki je izmeren rezultat i prema kom tehničkom uputstvu se tumači. Sačuvaj zapis sa datumom i lokacijom provere. Ako dobiješ samo opšti broj dana ili očitavanje sobne vlažnosti, pitaj da li je proverena i rezidualna vlaga u podlozi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ceresit Srbija opisuje više pristupa: brzo površinsko očitavanje može da pokaže raspored vlage za dalju proveru, dok se za procenu spremnosti koriste metode koje mere podlogu prema odgovarajućem postupku. Nemoj samostalno bušiti pod niti rukovati opremom za hemijsko merenje; dogovori metodu i tumačenje sa osobom koja je odgovorna za ugradnju."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Gde se uklapa oprema za sušenje"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ako merenje pokaže da podloga još nije u granici predviđenoj za tvoj pod, prvo proveri uzrok vlage i naredni korak sa izvođačem. Odvlaživač menja uslove vazduha u prostoru; to samo po sebi ne potvrđuje koliko vlage je ostalo u košuljici. Sistem namenjen sušenju košuljice radi kroz podne slojeve i mora da odgovara konkretnoj konstrukciji. Nijedna od ovih mašina ne zamenjuje završno merenje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Na stranici [sušilice za košuljicu](https://alatrent.rs/sr/alat/susilica-za-kosuljicu) i [odvlaživača vazduha](https://alatrent.rs/sr/alat/odvlazivac-isusivac-vazduha) pošalji opis posla i termin da bi se potvrdili odgovarajuća oprema, dodaci i uslovi. Za izbor odvlaživača prema prostoru i kondenzatu pogledaj i [vodič za iznajmljivanje odvlaživača](/sr/saveti/izbor-odvlazivaca-za-najam). Ako pitaš da li postojeći parket može da se obnovi, to je druga odluka obrađena u [vodiču o hoblovanju parketa](/sr/saveti/kada-parket-moze-da-se-hobluje)."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Kontrolna lista pre najma"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pre upita pripremi:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "vrstu košuljice i poznatu debljinu;",
+          "datum ugradnje i podatak da li je uključeno podno grejanje;",
+          "naziv završne obloge, lepka ili podnog sistema;",
+          "poslednje stručno merenje vlage, ako postoji, sa metodom i datumom;",
+          "opis problema koji želiš da rešiš i željeni termin."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Ako podloga ima aktivan izvor vlage ili ne znaš njenu konstrukciju, nemoj birati uređaj samo prema kvadraturi. Najpre zatraži procenu odgovorne stručne osobe."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Izvori"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "[Ceresit Srbija: Kako izmeriti vlažnost podloge](https://www.ceresit.rs/podrska/tehnicka-resenja/how-to-tiling/moisture-measure.html) — opis razlike između površinskog pregleda i merenja košuljice; navedene vrednosti važe u okviru tog proizvođačkog uputstva.",
+          "[MAPEI: Installation of Heated Screeds and Substrates for Laying Floors](https://cdnmedia.mapei.com/docs/librariesprovider52/line-technical-documentation-documents/laying-floor-screeds.pdf?sfvrsn=4da71987_0) — tehnički priručnik o proveri rezidualne vlage u odnosu na završni pod.",
+          "[Bona: R820 Technical Data Sheet](https://www.bona.com/globalassets/catalogassets/tds-bona-r820-en_20251127133558.pdf) — primer tehničkog lista koji zahteva merenje podloge za konkretan sistem.",
+          "[Junckers: Glued Hardwood Floors Installation Instructions](https://www.junckers.com/wood-flooring/guidance/technical-advice/product-data-sheets/c-floor-systems-commercial-residential/glued-hardwood-floors-specifiers-and-installation-instructions-c-1-3) — primer uputstva za određeni sistem lepljenog masivnog poda; njegove granice nisu univerzalne.",
+          "[MAPEI: Ultrabond P909 2K Plus Technical Data Sheet](https://cdnmedia.mapei.com/docs/librariesprovider2/products-documents/1_02512_ultrabond-p909-2k-plus_en_733a6072524b42c09ec630e5c32851b2.pdf) — primer zahteva za merenje i pripremu podloge u okviru određenog lepka."
+        ]
+      }
+    ],
+    "toolIds": [
+      "tool-088",
+      "tool-011"
+    ],
+    "status": "published",
+    "publishedAt": "2026-12-05T22:54:16Z",
+    "updatedAt": "2026-12-05T22:54:16Z"
   }
 ]

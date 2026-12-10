@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "runId": "guides-2026-12-10-070336Z",
+  "localDate": "2026-12-10",
+  "timezone": "Europe/Belgrade",
+  "scheduledLocalTime": "08:00",
+  "trigger": "heartbeat",
+  "startedAt": "2026-12-10T07:03:36.428Z",
+  "workResumedAt": "2026-12-10T17:53:16Z",
+  "finishedAt": null,
+  "status": "publishing",
+  "targetPackages": 3,
+  "selectedIds": [
+    "G038"
+  ],
+  "completedIds": [
+    "G038"
+  ],
+  "incompleteIds": [],
+  "errors": [],
+  "recovery": {
+    "recoveredAt": "2026-12-10T17:53:16Z",
+    "previousRun": "2026-12-08/run.json",
+    "previousRunStatus": "interrupted_recovered",
+    "staleOwnerRunId": "guides-2026-12-08-070921Z",
+    "resumeNote": "No package was selected in Dec 8; no work is duplicated. Dec 9 has no run file; no backfill is attempted."
+  },
+  "checksPerformed": [
+    "Pročitana su aktuelna pravila, prompt, queue, backlog, restoration, README i šabloni.",
+    "Pregledani su manifest, postojeći guide paketi, katalog, prethodni run-ovi i git status.",
+    "Pronađen je run od 8. decembra u in_progress bez izabranih paketa; potvrđena je istekla brava i zatvoren je kao interrupted_recovered.",
+    "Vlasnička brava stečena za današnji run; nijedna tuđa izmena nije prepisana.",
+    "Odabran je jedan sužen kandidat G038 posle pretrage, provere 32 javna vodiča i otvaranja modelskih/konkurentskih izvora; G026/G028/G029/G034 nisu ponovljeni.",
+    "Nacrt i zaseban kritički pregled završeni: 94/100, 0 tvrdih grešaka, 0 nerešenih ključnih pitanja; ljudski pregled nije obavljen.",
+    "Izolovan release worktree na origin/main (c03d7be); npm ci, typecheck, production build i svih 13 SEO testova prošlo posle ciljane Next.js zakrpe 16.4.5."
+  ],
+  "notes": [
+    "Rad na jednom kandidatu; preostali dnevni broj se ne popunjava bez opravdanih tema.",
+    "Push pokreće postojeći GitHub/Vercel tok; čeka se produkcioni deploy i javne provere."
+  ],
+  "new_count": 0,
+  "refresh_count": 0,
+  "published_count": 0,
+  "controlsExercised": {
+    "exclusiveLock": true,
+    "atomicQueueWrite": true,
+    "publicVerification": false,
+    "duplicateDailySeriesPrevented": true
+  },
+  "googleStatus": {
+    "status": "not_checked",
+    "requestsSubmitted": 0,
+    "indexedCount": null,
+    "privateSessionAccessAttempted": false
+  }
+}

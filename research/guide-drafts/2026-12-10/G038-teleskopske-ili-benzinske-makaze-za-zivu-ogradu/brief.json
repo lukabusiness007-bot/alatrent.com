@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "G038",
+  "slug": "teleskopske-ili-benzinske-makaze-za-zivu-ogradu",
+  "title": "Teleskopske ili benzinske makaze za živu ogradu: šta iznajmiti?",
+  "description": "Uporedi pristup, doseg i napajanje pre najma teleskopskih električnih ili benzinskih makaza za živu ogradu. Proveri grane, pristup i tačan komplet.",
+  "primaryKeyword": "teleskopske ili benzinske makaze za živu ogradu",
+  "variants": [
+    "električne teleskopske makaze za živu ogradu iznajmljivanje",
+    "benzinske makaze za živu ogradu najam Beograd",
+    "teleskopski ili motorni trimer za živu ogradu",
+    "koje makaze za živu ogradu iznajmiti"
+  ],
+  "language": "sr-Latn",
+  "audience": "Osoba u Beogradu koja želi da iznajmi motorne makaze i bira između teleskopskog električnog modela i benzinskog modela za svoju živu ogradu.",
+  "intent": "informational_commercial_selection",
+  "readerDecision": "Na osnovu položaja i pristupa živoj ogradi, dostupnog napajanja, debljine grančica i uslova rada odlučiti koji od dva konkretna artikla vredi proveriti za najam, ili da li samostalni rad nije prikladan.",
+  "cluster": "nega-zive-ograde",
+  "action": "new",
+  "canonicalTarget": "/sr/saveti/teleskopske-ili-benzinske-makaze-za-zivu-ogradu",
+  "commercialOwnerPaths": [
+    "/sr/alat/scheppach-el-tel-trimer-za-zivu-ogradu-etht500-cr-62834",
+    "/sr/alat/echo-hc-2020-motorni-trimer-za-zivu-ogradu-cr-32639"
+  ],
+  "toolIds": [
+    "crafter-62834",
+    "crafter-32639"
+  ],
+  "toolPaths": [
+    "/sr/alat/scheppach-el-tel-trimer-za-zivu-ogradu-etht500-cr-62834",
+    "/sr/alat/echo-hc-2020-motorni-trimer-za-zivu-ogradu-cr-32639"
+  ],
+  "catalogCheckedAt": "2026-12-10T17:54:21Z",
+  "publicPathsCheckedAt": "2026-12-10T17:54:21Z",
+  "reviewedInternalPaths": [
+    "/sr/saveti/trimer-ili-kosilica",
+    "/sr/saveti/kako-izabrati-merdevine",
+    "/sr/alat/scheppach-el-tel-trimer-za-zivu-ogradu-etht500-cr-62834",
+    "/sr/alat/echo-hc-2020-motorni-trimer-za-zivu-ogradu-cr-32639"
+  ],
+  "overlapWith": [
+    "/sr/saveti/trimer-ili-kosilica",
+    "/sr/saveti/kako-izabrati-merdevine",
+    "https://www.husqvarna.com/rs/ucite-i-otkrijte/buying-a-hedge-trimmer/",
+    "https://www.lidl.rs/c/pronalazenje-pravih-makaza-za-zivu-ogradu/s10087312"
+  ],
+  "overlapDecision": "Otvoreni vodiči Husqvarna Srbija i Lidl Srbija pokrivaju opšti izbor makaza za kupovinu, tipove, veličinu ograde i pogon. Ovaj tekst ne pravi novu opštu kupovnu tabelu: cilj mu je rental odluka između dva stvarno objavljena Alat Rent artikla i informacija koje treba dati pre upita. U manifestu nema vodiča o makazama za živu ogradu. G025 'Trimer ili kosilica' poredi opremu za travu; ovde je tema rezanje žive ograde, a reč trimer se razgraničava. G006 'Kako izabrati merdevine' odlučuje o pristupnoj opremi, ne o makazama. Lokalni SERP prikazuje oglase za najam benzinskih makaza, ali posebna pretraživačka tražnja za poređenjem teleskopskog i benzinskog najma nije izmerena.",
+  "distinctValue": "Vodič povezuje izbor sa dva aktuelno objavljena artikla i razlikuje rad na delu ograde koji traži produženi doseg od posla na kome je važniji pristup bez električnog kabla. Donosi listu podataka za najam i ograničava modelsku preporuku prema uputstvima; ne tvrdi da je jedan tip univerzalno bolji ili bezbedniji.",
+  "outline": [
+    "Ukratko: polaznu odluku usmeravaju bezbedan položaj rezanja i napajanje, ne samo naziv alata.",
+    "Tabela odluke: visina/doseg, pristup utičnici i kablu, oblik ograde, debljina grančica, prostor i uslovi rada.",
+    "Šta potvrđuju podaci za ETHT500 i HC-2020, a šta se ne sme zaključiti iz specifikacije.",
+    "Granice: ne tumačiti produženi alat kao dozvolu za merdevine, blizinu vodova ili nekontrolisan dohvat; uputstvo tačnog modela i procena mesta su presudni.",
+    "Kontrolna lista za upit za najam, povezana sa dva kataloška artikla i postojećim vodičem za travu."
+  ],
+  "sourceStatus": "primary_sources_opened_and_live_catalog_verified",
+  "unknowns": [
+    "Nije meren mesečni obim, težina ključne reči, pozicija, klikovi ni Google Search Console upiti.",
+    "Javna dostupnost, tačan sadržaj kompleta i stanje svakog primerka za konkretan termin nisu potvrđeni i ne navode se.",
+    "UK prodajna stranica za ETHT500 navodi UK tip utikača; to se ne prenosi na jedinicu u najmu. Lokalni utikač, kabl, pribor i stanje moraju se potvrditi.",
+    "Nije procenjena visina/udaljenost za konkretnu живу ogradu; produžena dužina uređaja nije radna visina ni garancija bezbednog dohvata.",
+    "ECHO uputstvo odnosi se samo na HC-2020 i američko tržište; gorivo, dodatke i lokalni komplet potvrditi za jedinicu koja se izdaje."
+  ],
+  "imagePlan": null,
+  "createdAt": "2026-12-10T17:54:21Z",
+  "sourceRevision": "cfc1b75"
+}

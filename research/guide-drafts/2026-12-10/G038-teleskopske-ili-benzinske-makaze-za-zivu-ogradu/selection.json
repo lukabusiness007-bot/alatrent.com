@@ -1,0 +1,33 @@
+{
+  "runId": "guides-2026-12-10-070336Z",
+  "localDate": "2026-12-10",
+  "rank": 1,
+  "candidateId": "G038",
+  "action": "new_guide",
+  "title": "Teleskopske ili benzinske makaze za živu ogradu: šta iznajmiti?",
+  "status": "selected",
+  "selectionReason": "Katalog ima dva različita objavljena artikla za istu korisničku potrebu: električne teleskopske makaze i benzinske makaze. Kvalitativna pretraga vraća generičke vodiče za kupovinu, ali i lokalne rezultate za najam; nijedan otvoreni rezultat ne poredi ova dva konkretna artikla za najam. Vodič je ograničen na odluku prema dohvatu/pristupu i napajanju, bez upoređivanja kupovina ili instrukcija rada.",
+  "fallbacks": [],
+  "researchedAlternatives": [
+    {
+      "id": "G026",
+      "decision": "deferred",
+      "reason": "Jučerašnja recenzija 88/100 i isti široki upit već je pokriven direktnim konkurentskim vodičem; nema razloga da se ponovo piše."
+    },
+    {
+      "id": "G028",
+      "decision": "deferred",
+      "reason": "I dalje nema modelskih specifikacija za kamere koje bi opravdale poređenje."
+    },
+    {
+      "id": "G029",
+      "decision": "deferred",
+      "reason": "Uslužna/hitna namera i stručne granice odgušenja ostaju ključne."
+    },
+    {
+      "id": "G034",
+      "decision": "deferred",
+      "reason": "Nepotvrđena zasebna namera za merdevine naspram skele i visoka stručna/bezbednosna granica."
+    }
+  ]
+}

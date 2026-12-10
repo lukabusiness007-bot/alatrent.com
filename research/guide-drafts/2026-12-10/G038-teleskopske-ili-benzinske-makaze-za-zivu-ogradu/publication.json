@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "G038",
+  "status": "ready_to_publish",
+  "policy": "publish_after_checks",
+  "publishedAt": null,
+  "updatedAt": null,
+  "publicUrl": null,
+  "sourceRevision": null,
+  "deploymentId": null,
+  "deploymentUrl": null,
+  "publicVerifiedAt": null,
+  "checks": [
+    {
+      "name": "editorial_94_of_100",
+      "status": "passed",
+      "scope": "separate internal critical second pass; no human review claimed"
+    },
+    {
+      "name": "draft_parser_and_citations",
+      "status": "passed",
+      "scope": "parseGuideMarkdown parses the title, table, lists and sources; each recorded source URL is present in article.md"
+    },
+    {
+      "name": "publication",
+      "status": "pending",
+      "scope": "No deployment or public guide URL yet"
+    }
+  ],
+  "googleDiscovery": {
+    "status": "not_checked",
+    "checkedAt": null,
+    "indexingRequestedAt": null,
+    "indexStatus": "unknown",
+    "requestsSubmitted": 0,
+    "evidence": null
+  },
+  "blocker": null
+}

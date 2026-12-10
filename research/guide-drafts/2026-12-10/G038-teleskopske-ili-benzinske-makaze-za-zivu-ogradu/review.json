@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "G038",
+  "status": "ready_to_publish",
+  "internalReview": {
+    "reviewedAt": "2026-12-10T18:02:05Z",
+    "reviewer": "Codex, separate critical second pass; same agent",
+    "isIndependentAgent": false,
+    "score": 94,
+    "rubric": {
+      "intent": {
+        "score": 18,
+        "max": 20,
+        "reason": "Odvojena praktična najamna odluka i dva živa lokalna artikla; široki proizvođački vodiči za kupovinu ipak se delimično preklapaju, a tačna pretraga nije izmerena."
+      },
+      "accuracy": {
+        "score": 24,
+        "max": 25,
+        "reason": "Otvoreni primarni izvori za oba tačna modela; brojke su tačno ograničene na ETHT500/HC-2020, a lokalni UK utikač i dostupnost su izričito isključeni."
+      },
+      "practical": {
+        "score": 19,
+        "max": 20,
+        "reason": "Tabela odlučuje prema pristupu i napajanju; lista traži mere, grane, pristup, termin i komplet. Nema cene ni obećanog učinka."
+      },
+      "safety": {
+        "score": 15,
+        "max": 15,
+        "reason": "Model-specifično ograničenje merdevina/preteranog dohvata i ventilacije potkrepljeno je HC-2020 uputstvom; ne daje se postupak rukovanja ni univerzalna bezbednosna garancija."
+      },
+      "clarity": {
+        "score": 9,
+        "max": 10,
+        "reason": "Direktan odgovor, uporedna tabela i kratak razdeok o razlici sa trimerom za travu; nema generičkih SEO odeljaka."
+      },
+      "siteRole": {
+        "score": 9,
+        "max": 10,
+        "reason": "Dva tačna komercijalna URL-a su ciljna; G025 i G006 su razgraničeni. Preostali bod je odbit zbog šireg konkurentskog kupovnog vodiča."
+      }
+    },
+    "factChecks": [
+      {
+        "claimId": "C01",
+        "sourceIds": [
+          "S01"
+        ],
+        "result": "verified_with_model_scope"
+      },
+      {
+        "claimId": "C02",
+        "sourceIds": [
+          "S01"
+        ],
+        "result": "qualified_model_and_local_variant"
+      },
+      {
+        "claimId": "C03",
+        "sourceIds": [
+          "S02"
+        ],
+        "result": "verified_with_model_scope"
+      },
+      {
+        "claimId": "C04",
+        "sourceIds": [
+          "S02"
+        ],
+        "result": "verified_with_model_scope"
+      },
+      {
+        "claimId": "C05",
+        "sourceIds": [
+          "S02"
+        ],
+        "result": "verified_with_model_scope"
+      },
+      {
+        "claimId": "C06",
+        "sourceIds": [
+          "S03"
+        ],
+        "result": "qualified_competitor_context"
+      },
+      {
+        "claimId": "C07",
+        "sourceIds": [
+          "S04"
+        ],
+        "result": "verified_business_public_page"
+      },
+      {
+        "claimId": "C08",
+        "sourceIds": [
+          "S04",
+          "S05"
+        ],
+        "result": "verified_business_public_page"
+      },
+      {
+        "claimId": "C09",
+        "sourceIds": [
+          "S05"
+        ],
+        "result": "verified_business_public_page"
+      },
+      {
+        "claimId": "C10",
+        "sourceIds": [
+          "S04"
+        ],
+        "result": "verified_business_public_page"
+      },
+      {
+        "claimId": "C11",
+        "sourceIds": [
+          "S06"
+        ],
+        "result": "verified_existing_guide"
+      },
+      {
+        "claimId": "C12",
+        "sourceIds": [],
+        "result": "qualified_editorial_inference"
+      }
+    ],
+    "overlapCheck": {
+      "passed": true,
+      "reviewedInventoryCount": 32,
+      "reviewedQueueCount": 37,
+      "reviewedPaths": [
+        "/sr/saveti/trimer-ili-kosilica",
+        "/sr/saveti/kako-izabrati-merdevine",
+        "/sr/alat/scheppach-el-tel-trimer-za-zivu-ogradu-etht500-cr-62834",
+        "/sr/alat/echo-hc-2020-motorni-trimer-za-zivu-ogradu-cr-32639"
+      ],
+      "externalOverlaps": [
+        "https://www.husqvarna.com/rs/ucite-i-otkrijte/buying-a-hedge-trimmer/",
+        "https://www.lidl.rs/c/pronalazenje-pravih-makaza-za-zivu-ogradu/s10087312"
+      ],
+      "decision": "No Alat Rent hedge-trimmer guide exists in the 32-entry manifest. G025 is about grass trimmers and lawnmowers; G006 is about access-equipment selection. Husqvarna/Lidl cover generic purchase criteria. This article remains narrow to local rental choice between two exact published tools and the details to supply before rental. Search results for rental were listings, not a comparative guide; exact local demand remains unmeasured."
+    },
+    "linkChecks": [
+      {
+        "path": "/sr/alat/scheppach-el-tel-trimer-za-zivu-ogradu-etht500-cr-62834",
+        "status": 200,
+        "scope": "production tool page; title, single H1 and self-canonical verified",
+        "checkedAt": "2026-12-10T17:54:21Z"
+      },
+      {
+        "path": "/sr/alat/echo-hc-2020-motorni-trimer-za-zivu-ogradu-cr-32639",
+        "status": 200,
+        "scope": "production tool page; title, single H1 and self-canonical verified",
+        "checkedAt": "2026-12-10T17:54:21Z"
+      },
+      {
+        "path": "/sr/saveti/trimer-ili-kosilica",
+        "status": 200,
+        "scope": "production guide; title/H1 and self-canonical verified",
+        "checkedAt": "2026-12-10T18:00:00Z"
+      },
+      {
+        "path": "https://www.scheppach.co.uk/en-GB/Electric-Telescopic-Hedge-Trimmer-ETHT500-500W-2.75m-Reach/5910509904",
+        "status": "opened",
+        "scope": "manufacturer product description and specifications",
+        "checkedAt": "2026-12-10T17:54:21Z"
+      },
+      {
+        "path": "https://www.echo-usa.com/getattachment/cc135762-0e5d-4d69-b257-ec1713911b4e/v2_HC-2020_U15015_110719_es.pdf",
+        "status": "opened",
+        "scope": "official HC-2020 manual, safety and specifications sections",
+        "checkedAt": "2026-12-10T17:54:21Z"
+      },
+      {
+        "path": "https://www.husqvarna.com/rs/ucite-i-otkrijte/buying-a-hedge-trimmer/",
+        "status": "opened",
+        "scope": "Serbian buying-guide competitor, overlap review only",
+        "checkedAt": "2026-12-10T17:54:21Z"
+      }
+    ],
+    "hardFailures": [],
+    "revisionCount": 1,
+    "corrections": [
+      "Removed unsupported generic noise comparison; kept only model-documented distinctions.",
+      "Kept ETHT500's 2.75 m as extended tool length, explicitly not safe reach or working height.",
+      "Removed all assumptions about fuel, local plug, kit, rental availability and price; the text asks users to confirm these for a chosen date."
+    ],
+    "limits": [
+      "Human expert review not performed; safety facts are tied to HC-2020 manual only.",
+      "No search volume, GSC query, rank, click or growth claim.",
+      "No current rental availability, condition, accessories or price asserted.",
+      "No safety judgment for the reader's actual site; unsafe height/overreach/wires require a separate qualified assessment."
+    ]
+  },
+  "humanReview": {
+    "status": "not_performed",
+    "name": null,
+    "reviewedAt": null,
+    "scope": null
+  },
+  "openQuestions": [],
+  "integrationGaps": [],
+  "publicationReadiness": {
+    "unresolvedCriticalQuestions": [],
+    "articleSha256": "d9582d5ca34bf841c844ec5ff9e21bfae7f703601662a6b03d2fe1a3838bc1c2",
+    "scopeLimits": [
+      "Unknown local unit configuration, availability, price and accessories; confirmation is requested before booking.",
+      "Exact user height/reach and plant condition are unknown; no definitive model fit is promised.",
+      "US-market HC-2020 manual and UK-market ETHT500 page do not prove local rental-unit configuration."
+    ],
+    "note": "Internal readiness only. Production deployment and public URL verification remain pending."
+  }
+}

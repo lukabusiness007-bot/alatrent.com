@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "id": "G038",
+  "researchedAt": "2026-12-10T17:54:21Z",
+  "searches": [
+    {
+      "query": "site:alatrent.rs/sr/saveti makaze za živu ogradu trimer za živu ogradu vodič",
+      "engine": "ugrađeno web pretraživanje Codex",
+      "observedAt": "2026-12-10T17:53:16Z",
+      "language": "sr-Latn",
+      "locale": null,
+      "device": null,
+      "openedUrls": [
+        "https://alatrent.rs/sr/saveti",
+        "https://alatrent.rs/sr/saveti/trimer-ili-kosilica"
+      ],
+      "observation": "Manifest ima 32 objavljena vodiča; nijedan naslov/namena ne govori o makazama za živu ogradu. G025 je poređenje trimera za travu i kosilice."
+    },
+    {
+      "query": "site:alatrent.rs/sr/alat ETHT500 OR HC-2020",
+      "engine": "ugrađeno web pretraživanje Codex i provera javnih stranica",
+      "observedAt": "2026-12-10T17:54:21Z",
+      "language": "sr-Latn",
+      "locale": null,
+      "device": null,
+      "openedUrls": [
+        "https://alatrent.rs/sr/alat/scheppach-el-tel-trimer-za-zivu-ogradu-etht500-cr-62834",
+        "https://alatrent.rs/sr/alat/echo-hc-2020-motorni-trimer-za-zivu-ogradu-cr-32639"
+      ],
+      "observation": "Obe lokalne stranice vraćaju 200, imaju self-canonical, po jedan H1 i javne opise. Scheppach stranica opisuje teleskopski alat za visoku živu ogradu sa zemlje uz potvrdu dohvata/nastavka. Echo stranica je namenjena ukrasnom žbunju i živim ogradama. Stranice jasno kažu da se model, pribor, cena i raspoloživost potvrđuju za konkretan upit."
+    },
+    {
+      "query": "makaze za živu ogradu teleskopske ili motorne kako izabrati Srbija",
+      "engine": "ugrađeno web pretraživanje Codex",
+      "observedAt": "2026-12-10T17:53:16Z",
+      "language": "sr-Latn",
+      "locale": null,
+      "device": null,
+      "openedUrls": [
+        "https://www.husqvarna.com/rs/ucite-i-otkrijte/buying-a-hedge-trimmer/",
+        "https://www.scheppach.co.uk/en-GB/Electric-Telescopic-Hedge-Trimmer-ETHT500-500W-2.75m-Reach/5910509904"
+      ],
+      "observation": "Husqvarna Srbija ima opšti vodič za kupovinu, uključujući visinu ograde, tip makaza i benzinske modele. Ovo je realno preklapanje sa širokom temom kupovine, pa brief i članak namerno sužavaju vlasništvo na izbor između dva lokalna artikla za najam."
+    },
+    {
+      "query": "iznajmljivanje teleskopskih makaza za živu ogradu Beograd",
+      "engine": "ugrađeno web pretraživanje Codex",
+      "observedAt": "2026-12-10T17:54:21Z",
+      "language": "sr-Latn",
+      "locale": null,
+      "device": null,
+      "openedUrls": [],
+      "observation": "Vraćeni rezultati nisu jasno pokazali zaseban vodič za ovu nameru; posmatrana je ponuda/kategorija. Rezultat nije kontrolisani Google top 10 i ne daje meru tražnje."
+    },
+    {
+      "query": "iznajmljivanje motornih makaza za živu ogradu Beograd",
+      "engine": "ugrađeno web pretraživanje Codex",
+      "observedAt": "2026-12-10T17:54:21Z",
+      "language": "sr-Latn",
+      "locale": null,
+      "device": null,
+      "openedUrls": [],
+      "observation": "Rezultat oglasa pokazuje da se motorne makaze nude za najam u Beogradu; konkretna cena/termin pripada oglasu i nije korišćen kao naša poslovna činjenica. Direktno otvaranje izvora pretraživač nije omogućio, pa je ovo opažanje rezultata, ne otvoren izvor."
+    },
+    {
+      "query": "5910509904 manual Scheppach ETHT500 pdf",
+      "engine": "ugrađeno web pretraživanje Codex",
+      "observedAt": "2026-12-10T17:54:21Z",
+      "language": "en",
+      "locale": null,
+      "device": null,
+      "openedUrls": [
+        "https://www.scheppach.co.uk/en-GB/Electric-Telescopic-Hedge-Trimmer-ETHT500-500W-2.75m-Reach/5910509904"
+      ],
+      "observation": "Zvanična Scheppach stranica identifikuje ETHT500 i povezuje operativno uputstvo za tu familiju modela. Uputstvo ne koristi se za tvrdnje u tekstu o detaljnom postupku rada."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.scheppach.co.uk/en-GB/Electric-Telescopic-Hedge-Trimmer-ETHT500-500W-2.75m-Reach/5910509904",
+      "title": "Electric Telescopic Hedge Trimmer ETHT500 | 500W | 2.75m Reach",
+      "publisher": "Scheppach UK (manufacturer product page)",
+      "accessedAt": "2026-12-10T17:54:21Z",
+      "publishedOrUpdatedAt": "unknown",
+      "kind": "manufacturer_specs",
+      "model": "ETHT500, article number 5910509904, UK sales page",
+      "locationInSource": "Description and Specifications, product page lines 100–150 in captured view",
+      "claims": [
+        "C01",
+        "C02"
+      ],
+      "limitations": "The page is the UK market variant and lists a UK plug; its cable/plug specifications are not asserted about the locally rented unit. The extended device length is not usable reach or a safe working-height recommendation.",
+      "access_status": "opened"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.echo-usa.com/getattachment/cc135762-0e5d-4d69-b257-ec1713911b4e/v2_HC-2020_U15015_110719_es.pdf",
+      "title": "HC-2020 Operator’s Manual",
+      "publisher": "ECHO Incorporated",
+      "accessedAt": "2026-12-10T17:54:21Z",
+      "publishedOrUpdatedAt": "2019-11 (document identifier/date shown)",
+      "kind": "manufacturer_manual",
+      "model": "HC-2020; manufacturer manual for US market",
+      "locationInSource": "Safety pp. 8–11, sections Read the Manuals, Keep a Solid Stance, exhaust and ladder warning; Specifications pp. 40–41",
+      "claims": [
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "limitations": "US-market manual. Fuel, included accessories, local variant, and availability must not be assumed. Ladder and overreach warnings apply specifically to this model and are not offered as a complete safety procedure for other models.",
+      "access_status": "opened"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.husqvarna.com/rs/ucite-i-otkrijte/buying-a-hedge-trimmer/",
+      "title": "Stvari koje treba imati u vidu pri kupovini makaza za živu ogradu",
+      "publisher": "Husqvarna Srbija",
+      "accessedAt": "2026-12-10T17:54:21Z",
+      "publishedOrUpdatedAt": "unknown",
+      "kind": "competitor_or_manufacturer_guide",
+      "model": null,
+      "locationInSource": "Article sections on types of hedge trimmers, pole hedge trimmers, and gasoline models",
+      "claims": [
+        "C06"
+      ],
+      "limitations": "Manufacturer's purchase guide. Used to understand topic overlap and decision criteria, not as neutral proof of safety, performance, or rental suitability; no wording or structure copied.",
+      "access_status": "opened"
+    },
+    {
+      "id": "S04",
+      "url": "https://alatrent.rs/sr/alat/scheppach-el-tel-trimer-za-zivu-ogradu-etht500-cr-62834",
+      "title": "Iznajmljivanje teleskopskih makaza za živu ogradu — Beograd | Alat Rent",
+      "publisher": "Alat Rent public catalog",
+      "accessedAt": "2026-12-10T17:54:21Z",
+      "publishedOrUpdatedAt": "page does not expose a reliable last-updated date",
+      "kind": "site_catalog",
+      "model": "crafter-62834, Scheppach ETHT500",
+      "locationInSource": "Public H1, 'O ovom alatu', 'Model iz kataloga', and reservation confirmation note",
+      "claims": [
+        "C07",
+        "C08"
+      ],
+      "limitations": "Public page presence is not confirmation of current inventory, condition, exact accessories, price, or availability for a requested date.",
+      "access_status": "opened"
+    },
+    {
+      "id": "S05",
+      "url": "https://alatrent.rs/sr/alat/echo-hc-2020-motorni-trimer-za-zivu-ogradu-cr-32639",
+      "title": "Iznajmljivanje makaza za živu ogradu — Beograd | Alat Rent",
+      "publisher": "Alat Rent public catalog",
+      "accessedAt": "2026-12-10T17:54:21Z",
+      "publishedOrUpdatedAt": "page does not expose a reliable last-updated date",
+      "kind": "site_catalog",
+      "model": "crafter-32639, Echo HC-2020",
+      "locationInSource": "Public H1, 'O ovom alatu', 'Model iz kataloga', and reservation confirmation note",
+      "claims": [
+        "C09",
+        "C10"
+      ],
+      "limitations": "Public page presence is not confirmation of current inventory, condition, exact accessories, price, or availability for a requested date.",
+      "access_status": "opened"
+    },
+    {
+      "id": "S06",
+      "url": "https://alatrent.rs/sr/saveti/trimer-ili-kosilica",
+      "title": "Trimer ili kosilica: izbor prema travi, ivicama i terenu",
+      "publisher": "Alat Rent public guide manifest",
+      "accessedAt": "2026-12-10T17:54:21Z",
+      "publishedOrUpdatedAt": "2026-10-20",
+      "kind": "site_guide",
+      "model": null,
+      "locationInSource": "Public page H1 and title; topic scope confirmed in current published manifest entry G025",
+      "claims": [
+        "C11"
+      ],
+      "limitations": "G025 concerns grass trimming and mowers; only used to clarify terminology and prevent duplication.",
+      "access_status": "opened"
+    }
+  ],
+  "claimMap": [
+    {
+      "id": "C01",
+      "articleClaim": "Scheppach ETHT500 je električni teleskopski trimer za živu ogradu; proizvođač za ovu prodajnu varijantu prikazuje 2.75 m produženu dužinu uređaja i maksimalni prečnik reza 16 mm.",
+      "articleSection": "Šta se zaista poredi",
+      "sourceIds": [
+        "S01"
+      ],
+      "status": "verified_primary",
+      "applicability": "Samo ETHT500 i specifikacije navedene na zvaničnoj stranici; 2.75 m nije radna visina niti bezbedan doseg.",
+      "reviewerNote": "Ograničeno na tačan model. Numeričke vrednosti se ne generalizuju."
+    },
+    {
+      "id": "C02",
+      "articleClaim": "Scheppach ETHT500 je električni alat, što izbor uslovljava proverom napajanja i putanje kabla na lokaciji.",
+      "articleSection": "Koji alat vredi proveriti",
+      "sourceIds": [
+        "S01"
+      ],
+      "status": "verified_primary",
+      "applicability": "Električni tip prema proizvođaču; lokalni priključak i pribor potvrditi za jedinicu iz najma.",
+      "reviewerNote": "Ne prenosi UK plug/cable detalje."
+    },
+    {
+      "id": "C03",
+      "articleClaim": "ECHO HC-2020 koristi vazdušno hlađeni dvotaktni benzinski motor; proizvođač navodi 4.5 kg suve mase.",
+      "articleSection": "Šta se zaista poredi",
+      "sourceIds": [
+        "S02"
+      ],
+      "status": "verified_primary",
+      "applicability": "Samo HC-2020; ne porediti ovu suvu masu direktno sa Scheppach neto masom ili sa osećajem rukovanja.",
+      "reviewerNote": "Masa uklonjena iz preporuke jer su specifikacije različito iskazane."
+    },
+    {
+      "id": "C04",
+      "articleClaim": "HC-2020 uputstvo zahteva stabilan oslonac i izričito zabranjuje rad na merdevinama i preterano posezanje.",
+      "articleSection": "Bezbednost ima prednost nad izborom",
+      "sourceIds": [
+        "S02"
+      ],
+      "status": "verified_primary",
+      "applicability": "Odnosi se samo na HC-2020; vodič ga ne pretvara u sveobuhvatno uputstvo za bezbednost.",
+      "reviewerNote": "U članku se navodi ograničenje, ne postupak rada."
+    },
+    {
+      "id": "C05",
+      "articleClaim": "Uputstvo za HC-2020 upozorava da se uređaj ne koristi u zatvorenom ili nedovoljno provetrenom prostoru zbog izduvnih gasova.",
+      "articleSection": "Bezbednost ima prednost nad izborom",
+      "sourceIds": [
+        "S02"
+      ],
+      "status": "verified_primary",
+      "applicability": "Samo benzinski model HC-2020.",
+      "reviewerNote": "Kvalifikovano prema manualu."
+    },
+    {
+      "id": "C06",
+      "articleClaim": "Visina/oblik ograde i da li je bitan veliki doseg mogu da budu kriterijumi za razmatranje tipa makaza; benzinske makaze su odvojena kategorija od teleskopskih.",
+      "articleSection": "Kratka odluka",
+      "sourceIds": [
+        "S03"
+      ],
+      "status": "qualified",
+      "applicability": "Opšti kriterijumi u Husqvarna vodiču; njegove kupovne preporuke se ne predstavljaju kao rental savet ili bezbednosna procena.",
+      "reviewerNote": "Koristi se kao overlap check i kontekst, ne kao prepis."
+    },
+    {
+      "id": "C07",
+      "articleClaim": "Alat Rent javno navodi Scheppach ETHT500 teleskopske makaze i traži da se doseg/pribor potvrde za posao.",
+      "articleSection": "Povezani modeli za upit",
+      "sourceIds": [
+        "S04"
+      ],
+      "status": "verified_business",
+      "applicability": "Samo javna stranica; ne potvrđuje trenutnu dostupnost.",
+      "reviewerNote": "Live HTTP 200, self-canonical, exact H1."
+    },
+    {
+      "id": "C08",
+      "articleClaim": "Tačan model, cena, pribor i raspoloživost potvrđuju se prema konkretnom terminu.",
+      "articleSection": "Pre upita za najam",
+      "sourceIds": [
+        "S04",
+        "S05"
+      ],
+      "status": "verified_business",
+      "applicability": "Aktuelna napomena na obe javne stranice Alat Rent.",
+      "reviewerNote": "Bez cene/dostupnosti u tekstu."
+    },
+    {
+      "id": "C09",
+      "articleClaim": "Alat Rent javno navodi ECHO HC-2020 kao motorni trimer namenjen oblikovanju i održavanju ukrasnog žbunja i živih ograda.",
+      "articleSection": "Povezani modeli za upit",
+      "sourceIds": [
+        "S05"
+      ],
+      "status": "verified_business",
+      "applicability": "Samo opis javne stranice i navedeni model.",
+      "reviewerNote": "Live HTTP 200, self-canonical, exact H1."
+    },
+    {
+      "id": "C10",
+      "articleClaim": "Javna stranica za Scheppach opisuje upotrebu za živu ogradu sa zemlje uz potvrdu dohvata i nastavka.",
+      "articleSection": "Kratka odluka",
+      "sourceIds": [
+        "S04"
+      ],
+      "status": "verified_business",
+      "applicability": "Opis kataloga ne zamenjuje model-specifično uputstvo ili procenu mesta.",
+      "reviewerNote": "Ne izvoditi univerzalnu tvrdnju o bezbednosti."
+    },
+    {
+      "id": "C11",
+      "articleClaim": "Objavljeni Alat Rent vodič G025 je naslovljen i opisan kao izbor trimera ili kosilice za travu.",
+      "articleSection": "Ako pod trimerom misliš na travu",
+      "sourceIds": [
+        "S06"
+      ],
+      "status": "verified_business",
+      "applicability": "Samo razgraničenje teme.",
+      "reviewerNote": "Ne ponavlja G025."
+    },
+    {
+      "id": "C12",
+      "articleClaim": "Predlog koji se zasniva na dohvatljivosti, napajanju, geometriji i bezbednosti je urednička matrica, ne proizvođačka garancija da će model odgovarati.",
+      "articleSection": "Tabela odluke",
+      "sourceIds": [],
+      "status": "qualified",
+      "applicability": "Kriterijumi za prikupljanje podataka; uslovna odluka se potvrđuje prema tačnom modelu i mestu rada.",
+      "reviewerNote": "Označeno kao izborna heuristika, ne specifikacija."
+    }
+  ],
+  "searchMetrics": {
+    "monthlyVolume": null,
+    "keywordDifficulty": null,
+    "googlePosition": null,
+    "source": null,
+    "period": null
+  },
+  "constraints": [
+    "Pretrage su kvalitativne i nisu kontrolisani Google rangovi; ne tvrdimo pozicije, PAA, obim ili CTR.",
+    "Dostupnost, cena i sadržaj kompleta ne mogu se izvesti iz javne alat-stranice.",
+    "Ne preporučivati rad sa merdevina, preterano posezanje, blizinu vodova ili nedovoljno provetrene prostore za HC-2020.",
+    "Ne prenositi specifikacije Scheppach ETHT500 iz UK prodajne varijante na lokalnu jedinicu (posebno utikač/kabl).",
+    "Ne mešati trimer za travu iz G025 sa makazama za živu ogradu."
+  ],
+  "openQuestions": [],
+  "fieldDefinitions": {
+    "searches": "query, engine/tool, observedAt, language, locale, device, openedUrls, observation; unknown fields are null",
+    "sources": "id, url, title, publisher, accessedAt, kind, model, locationInSource, claims, limitations, access_status; only actually opened pages",
+    "claimMap": "id, articleClaim, articleSection, sourceIds, status, applicability, reviewerNote; status verified_primary|verified_business|needs_model_confirmation|unsupported"
+  }
+}

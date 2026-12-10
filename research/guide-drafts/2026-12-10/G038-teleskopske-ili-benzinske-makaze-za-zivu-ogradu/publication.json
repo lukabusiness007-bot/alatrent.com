@@ -1,30 +1,45 @@
 {
   "schemaVersion": 1,
   "id": "G038",
-  "status": "ready_to_publish",
+  "status": "published",
   "policy": "publish_after_checks",
-  "publishedAt": null,
+  "publishedAt": "2026-12-10T18:14:07Z",
   "updatedAt": null,
   "publicUrl": null,
-  "sourceRevision": null,
-  "deploymentId": null,
+  "sourceRevision": "da9ea662250729e2773eae953848585f2699aed9",
+  "deploymentId": "DQuKJyXwdWdJZQHonyf6JiLvgSSr",
   "deploymentUrl": null,
-  "publicVerifiedAt": null,
+  "publicVerifiedAt": "2026-12-10T18:15:03Z",
   "checks": [
     {
       "name": "editorial_94_of_100",
       "status": "passed",
-      "scope": "separate internal critical second pass; no human review claimed"
+      "scope": "critical second pass; human review not performed"
     },
     {
       "name": "draft_parser_and_citations",
       "status": "passed",
-      "scope": "parseGuideMarkdown parses the title, table, lists and sources; each recorded source URL is present in article.md"
+      "scope": "title, table, two lists, and all cited source URLs parsed locally"
     },
     {
-      "name": "publication",
-      "status": "pending",
-      "scope": "No deployment or public guide URL yet"
+      "name": "production_guide",
+      "status": "passed",
+      "scope": "HTTP 200; expected title and model links; one H1; self-canonical; robots index, follow; rendered comparison table and lists; source links present"
+    },
+    {
+      "name": "hub_and_sitemap",
+      "status": "passed",
+      "scope": "hub links the guide; sitemap contains it once with 2026-12-10 lastmod; robots.txt and sitemap return 200"
+    },
+    {
+      "name": "existing_guides",
+      "status": "passed",
+      "scope": "all 32 previously published guide URLs return 200 with their self-canonical intact"
+    },
+    {
+      "name": "vercel_deployment",
+      "status": "passed",
+      "scope": "GitHub commit status for source revision reports Vercel success"
     }
   ],
   "googleDiscovery": {
@@ -33,7 +48,7 @@
     "indexingRequestedAt": null,
     "indexStatus": "unknown",
     "requestsSubmitted": 0,
-    "evidence": null
+    "evidence": "Search Console was not opened; sitemap presence and indexable robots directives were verified publicly."
   },
   "blocker": null
 }

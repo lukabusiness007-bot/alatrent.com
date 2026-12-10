@@ -7,8 +7,8 @@
   "trigger": "heartbeat",
   "startedAt": "2026-12-10T07:03:36.428Z",
   "workResumedAt": "2026-12-10T17:53:16Z",
-  "finishedAt": null,
-  "status": "publishing",
+  "finishedAt": "2026-12-10T18:15:03Z",
+  "status": "completed",
   "targetPackages": 3,
   "selectedIds": [
     "G038"
@@ -32,19 +32,22 @@
     "Vlasnička brava stečena za današnji run; nijedna tuđa izmena nije prepisana.",
     "Odabran je jedan sužen kandidat G038 posle pretrage, provere 32 javna vodiča i otvaranja modelskih/konkurentskih izvora; G026/G028/G029/G034 nisu ponovljeni.",
     "Nacrt i zaseban kritički pregled završeni: 94/100, 0 tvrdih grešaka, 0 nerešenih ključnih pitanja; ljudski pregled nije obavljen.",
-    "Izolovan release worktree na origin/main (c03d7be); npm ci, typecheck, production build i svih 13 SEO testova prošlo posle ciljane Next.js zakrpe 16.4.5."
+    "Izolovan release worktree na origin/main (c03d7be); npm ci, typecheck, production build i svih 13 SEO testova prošlo posle ciljane Next.js zakrpe 16.4.5.",
+    "Objava proverena produkciono: novi vodič 200, očekivan naslov/tekst, jedan H1, self-canonical, index/follow, hub link, sitemap unos jednom sa 2026-12-10 lastmod; svih 32 ranijih vodiča ostalo je 200 sa canonicalom.",
+    "GitHub status za Vercel potvrđuje success na izvornom commitu da9ea662250729e2773eae953848585f2699aed9. Search Console nije otvaran; Google status ostaje not_checked."
   ],
   "notes": [
     "Rad na jednom kandidatu; preostali dnevni broj se ne popunjava bez opravdanih tema.",
-    "Push pokreće postojeći GitHub/Vercel tok; čeka se produkcioni deploy i javne provere."
+    "Push pokreće postojeći GitHub/Vercel tok; čeka se produkcioni deploy i javne provere.",
+    "Objavljen jedan novi vodič; nema opravdane dopune niti drugih kandidata iznad praga kvaliteta."
   ],
-  "new_count": 0,
+  "new_count": 1,
   "refresh_count": 0,
-  "published_count": 0,
+  "published_count": 1,
   "controlsExercised": {
     "exclusiveLock": true,
     "atomicQueueWrite": true,
-    "publicVerification": false,
+    "publicVerification": true,
     "duplicateDailySeriesPrevented": true
   },
   "googleStatus": {
